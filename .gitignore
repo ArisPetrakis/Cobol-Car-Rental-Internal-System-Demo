@@ -1,0 +1,12 @@
+# Ignore everything by default
+*
+
+# Keep this ignore file
+!.gitignore
+
+# Keep CRMS source and copybooks
+!CRMS/
+!CRMS/cpy/
+!CRMS/cpy/**
+!CRMS/src/
+!CRMS/src/**
